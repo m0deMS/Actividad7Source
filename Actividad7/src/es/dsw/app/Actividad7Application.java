@@ -13,6 +13,8 @@ public class Actividad7Application {
 		System.out.println("##################################################");
 		Profesor objProfesor = new Profesor("Pepito", "Sanchez", "44332234L");
 		System.out.println("El nuevo profesor se llama " + objProfesor.getNombre());
+		Alumno objAlumno = new Alumno("Pepita", "Sanchez", "44332234L");
+		System.out.println("El nuevo alumno se llama " + objAlumno.getNombre());
 		
 
 
